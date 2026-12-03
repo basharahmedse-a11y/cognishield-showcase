@@ -25,4 +25,4 @@ AI-powered insider-threat detection. Instead of alerting on every unusual event,
 React · TypeScript · WebSocket · Docker
 
 ---
-Built by **Bashar Ahmed Abdullah** · [BashX](https://YOUR-DOMAIN) · [Case study](https://YOUR-DOMAIN/#case-studies)
+Built by **Bashar Ahmed Abdullah** · [BashX](https://bashx-pi.vercel.app) · [Case study](https://bashx-pi.vercel.app/work/cognishield/)
